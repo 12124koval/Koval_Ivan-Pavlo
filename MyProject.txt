@@ -1,0 +1,4 @@
+Modular Work
+Student: Ivan-Pavlo Koval
+Project: GitHub and Trello
+This is my first project file.
