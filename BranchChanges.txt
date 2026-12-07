@@ -1,0 +1,10 @@
+Branch: branch_Ivan-Pavlo
+
+Student: Ivan-Pavlo Koval
+
+Project: Modular Work
+
+Changes:
+- Created a new Git branch.
+- Added a new project file.
+- Made changes in the branch.
